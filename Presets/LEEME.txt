@@ -1,0 +1,3 @@
+Los presets de fabrica estan en Source/PresetManager.cpp.
+Los presets de usuario (.tmfpreset) se guardan en:
+Documentos\The Manager Factory Studios\Master\Presets
